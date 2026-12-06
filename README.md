@@ -29,7 +29,7 @@
 <h2> I'm currently ...</h2>
 
 - 🔭 coding automation projects.
-- 🌱 learning Vite & Kotlin (Both are SO COOL!)
+- 🌱 rewriting in Rust & GO (No AIs were harmed in the process!)
 - 📚 Reading: **"Competing in the Age of AI: Strategy and Leadership When Algorithms and Networks Run the World"**
 - 🎮 playing GTA VI🚗, BGMI 🔫, Brainrot Royale 🤖 CS:GO 🔫 and CODM 🧟
 
